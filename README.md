@@ -1,9 +1,9 @@
-🤖 Intelligent Document Q&A System
+🤖 **Intelligent Document Q&A System**
 
-A high-performance Retrieval-Augmented Generation (RAG) system designed to provide accurate, context-aware answers from custom document datasets. This project leverages the Endee Vector Database for efficient semantic search and Sentence Transformers for high-quality embedding generation.
+A high-performance Retrieval-Augmented Generation (RAG) system designed to provide accurate, context-aware answers from custom document datasets. This project leverages the **Endee Vector Database** for efficient semantic search and **Sentence Transformers** for high-quality embedding generation.
 
 
-🏗️ System Architecture
+🏗️ **System Architecture**
 
 The system follows a streamlined RAG pipeline that bridges document ingestion with real-time semantic retrieval.
 
@@ -16,7 +16,7 @@ Endee Vector Database: Stores embeddings and performs lightning-fast HNSW-based 
 RAG Orchestrator: Combines retrieved context with user queries to generate grounded responses.
 
 
-🚀 Quick Start
+🚀 **Quick Start**
 
 1. Start Endee Vector Database
 
@@ -47,7 +47,7 @@ CLI Mode: python cli.py interactive
 Web UI: streamlit run app.py
 
 
-🌟 Key Features
+🌟 **Key Features**
 
 Semantic Intelligence: Moves beyond keyword matching to meaning-based retrieval.
 
@@ -60,12 +60,12 @@ Scalable Architecture: Built to handle thousands of documents with metadata filt
 Comprehensive Testing: Includes a full pytest suite for system reliability.
 
 
-📊 Technical Specifications
+📊 **Technical Specifications**
 
 ![alt text](image.png)
 
 
-⚙️ Detailed Endee Configuration & Troubleshooting
+⚙️ **Detailed Endee Configuration & Troubleshooting** 
 
 For advanced users and deployment tuning:
 
@@ -78,14 +78,14 @@ Performance Tuning: Adjust NDD_NUM_THREADS in Docker environment variables to ma
 Troubleshooting: If port 8080 is blocked, map to a different host port (e.g., -p 8081:8080) and update your .env file accordingly.
 
 
-🧪 Testing
+🧪 **Testing**
 
 Ensure code integrity and system performance:
 
 pytest tests/ -v --cov=src
 
 
-🔮 Future Roadmap
+🔮 **Future Roadmap**
 
 [ ] LLM Integration: Seamless switching between OpenAI, Anthropic, or local Ollama models.
 
@@ -94,5 +94,3 @@ pytest tests/ -v --cov=src
 [ ] Advanced Analytics: Monitoring retrieval quality with RAGAS.
 
 [ ] Multi-Tenancy: Secure document access control.
-
-Developed with ❤️ using Endee Vector Database.
