@@ -7,13 +7,13 @@ A high-performance Retrieval-Augmented Generation (RAG) system designed to provi
 
 The system follows a streamlined RAG pipeline that bridges document ingestion with real-time semantic retrieval.
 
-Document Processor: Loads and chunks documents (PDF, TXT, DOCX, MD) into semantic units.
+- Document Processor: Loads and chunks documents (PDF, TXT, DOCX, MD) into semantic units.
 
-Embedding Generator: Converts text into 384-dimensional vectors using all-MiniLM-L6-v2.
+- Embedding Generator: Converts text into 384-dimensional vectors using all-MiniLM-L6-v2.
 
-Endee Vector Database: Stores embeddings and performs lightning-fast HNSW-based similarity searches.
+- Endee Vector Database: Stores embeddings and performs lightning-fast HNSW-based similarity searches.
 
-RAG Orchestrator: Combines retrieved context with user queries to generate grounded responses.
+- RAG Orchestrator: Combines retrieved context with user queries to generate grounded responses.
 
 
 🚀 **Quick Start**
@@ -49,15 +49,15 @@ Web UI: streamlit run app.py
 
 🌟 **Key Features**
 
-Semantic Intelligence: Moves beyond keyword matching to meaning-based retrieval.
+- Semantic Intelligence: Moves beyond keyword matching to meaning-based retrieval.
 
-Production-Ready Stack: Modular design with centralized configuration (settings.py), logging, and error handling.
+- Production-Ready Stack: Modular design with centralized configuration (settings.py), logging, and error handling.
 
-Dual-Interface: Full-featured CLI for automation and a sleek Streamlit web interface for users.
+- Dual-Interface: Full-featured CLI for automation and a sleek Streamlit web interface for users.
 
-Scalable Architecture: Built to handle thousands of documents with metadata filtering and configurable precision.
+- Scalable Architecture: Built to handle thousands of documents with metadata filtering and configurable precision.
 
-Comprehensive Testing: Includes a full pytest suite for system reliability.
+- Comprehensive Testing: Includes a full pytest suite for system reliability.
 
 
 📊 **Technical Specifications**
@@ -69,13 +69,13 @@ Comprehensive Testing: Includes a full pytest suite for system reliability.
 
 For advanced users and deployment tuning:
 
-Authentication: Run with -e NDD_AUTH_TOKEN=your_token to secure the instance.
+- Authentication: Run with -e NDD_AUTH_TOKEN=your_token to secure the instance.
 
-Build from Source: Supported for Linux (AVX2/AVX512) and macOS (NEON/Apple Silicon) via the install.sh and run.sh scripts in the Endee repository.
+- Build from Source: Supported for Linux (AVX2/AVX512) and macOS (NEON/Apple Silicon) via the install.sh and run.sh scripts in the Endee repository.
 
-Performance Tuning: Adjust NDD_NUM_THREADS in Docker environment variables to match your host hardware.
+- Performance Tuning: Adjust NDD_NUM_THREADS in Docker environment variables to match your host hardware.
 
-Troubleshooting: If port 8080 is blocked, map to a different host port (e.g., -p 8081:8080) and update your .env file accordingly.
+- Troubleshooting: If port 8080 is blocked, map to a different host port (e.g., -p 8081:8080) and update your .env file accordingly.
 
 
 🧪 **Testing**
