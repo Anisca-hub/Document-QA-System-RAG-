@@ -24,7 +24,7 @@ docker run -d -p 8080:8080 -v endee-data:/data --name endee-server endeeio/endee
 
 2. Setup
 
-git clone https://github.com/Anisca-hub/intelligent-doc-qa.git
+git clone https://github.com/Anisca-hub/Document-QA-System-RAG
 
 cd intelligent-doc-qa
 
